@@ -300,7 +300,12 @@ def fallback_brief(stats: Dict, state: Dict) -> MarketBrief:
             Recommendation(
                 job_title=role if role != "the role" else "Suggested role",
                 salary_band=(
-                    f"{salary_format(low, currency)} - {salary_format(high, currency)}"
+                    (
+                        f"directional ({disclosed_count} {'posting' if disclosed_count == 1 else 'postings'}): "
+                        f"{salary_format(low, currency)} - {salary_format(high, currency)}"
+                        if 0 < disclosed_count < 10
+                        else f"{salary_format(low, currency)} - {salary_format(high, currency)}"
+                    )
                     if low > 0 and high > 0
                     else "Undisclosed - validate local market pay"
                 ),

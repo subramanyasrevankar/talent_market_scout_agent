@@ -1,5 +1,5 @@
 {
-  "summary": "The search found 49 relevant postings for Data Analyst in Bangalore; 11 of 49 dated postings were created in the last 30 days; the newest is 0 days old. Valid annual pay was disclosed by 21 of 49 postings (43%); the median is 9.0 lakh INR per year.",
+  "summary": "The search found 49 relevant postings for Data Analyst in Bangalore; 11 of 49 dated postings were created in the last 30 days; the newest is 1 days old. Valid annual pay was disclosed by 21 of 49 postings (43%); the median is 9.0 lakh INR per year.",
   "insights": [
     {
       "finding": "49 postings were analysed for demand; top hiring employers are Multi Recruit, Wissen Technology, Amagi Media Labs.",
@@ -18,7 +18,7 @@
       "supporting_posting_count": 21
     },
     {
-      "finding": "11 of 49 dated postings were created in the last 30 days; the newest was 0 days ago.",
+      "finding": "11 of 49 dated postings were created in the last 30 days; the newest was 1 days ago.",
       "confidence": "High",
       "posting_count": 49,
       "confidence_reason": "High confidence is based on 49 dated postings; high confidence requires at least 30.",
@@ -37,7 +37,7 @@
   "recent_hiring_activity": {
     "dated_posting_count": 49,
     "postings_last_30_days": 11,
-    "most_recent_posting_days_ago": 0
+    "most_recent_posting_days_ago": 1
   },
   "salary_statistics": {
     "salary_currency": "INR",
@@ -132,10 +132,9 @@
       "Salary statistics include only finite, non-predicted values within the plausibility bounds; reported values are annualized and converted to the display currency. A missing source period is treated as annual.",
       "Postings without a source currency use the INR market currency; original currency and period fields remain unchanged in raw postings.",
       "Pay counted when min and max are both present and above 0; a min of 0 is treated as missing; annual values outside 1,000-1,000,000 USD are excluded; predicted salaries are excluded.",
-      "Skills computed from 49 of 49 postings with usable text. Skill counts are based on the description text Adzuna returns, which may be shortened, so they can undercount.",
-      "Structured brief validation failed (attempt 1/2): BadRequestError."
+      "Skills computed from 49 of 49 postings with usable text. Skill counts are based on the description text Adzuna returns, which may be shortened, so they can undercount."
     ]
   },
   "generated_with": "live APIs",
-  "run_timestamp_utc": "2026-12-14T03:10:55.102614+00:00"
+  "run_timestamp_utc": "2026-12-14T16:03:46.622024+00:00"
 }

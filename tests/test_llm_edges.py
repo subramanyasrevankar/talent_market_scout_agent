@@ -746,7 +746,7 @@ def test_structured_salary_confidence_and_disclosure_count_are_enforced(monkeypa
         {"skill_name": "SQL", "posting_count": 15, "percentage": 30.0}
     ]
     assert brief.recommendations[0].job_title == "Data Analyst"
-    assert brief.recommendations[0].salary_band == "12.0 lakh INR per year - 16.0 lakh INR per year"
+    assert brief.recommendations[0].salary_band == "directional (9 postings): 12.0 lakh INR per year - 16.0 lakh INR per year"
     assert brief.recommendations[0].top_skills == ["SQL"]
 
 
@@ -803,7 +803,7 @@ def test_model_recommendations_use_computed_annual_salary_and_filtered_skills(mo
 
     recommendation = result["brief"]["recommendations"][0]
     assert recommendation["job_title"] == "Data Analyst"
-    assert recommendation["salary_band"] == "12.0 lakh INR per year - 16.0 lakh INR per year"
+    assert recommendation["salary_band"] == "directional (9 postings): 12.0 lakh INR per year - 16.0 lakh INR per year"
     assert recommendation["top_skills"] == ["SQL", "PostgreSQL"]
 
 

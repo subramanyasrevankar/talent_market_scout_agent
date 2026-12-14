@@ -1,7 +1,7 @@
 # Talent Market Brief
 
 ## Summary
-The search found 50 relevant postings for Software engineer in Austin, Texas; 36 of 50 dated postings were created in the last 30 days; the newest is 2 days old. Valid annual pay was disclosed by 4 of 50 postings (8%); the median is 194,000 USD per year.
+The search found 50 relevant postings for Software engineer in Austin, Texas; 35 of 50 dated postings were created in the last 30 days; the newest is 2 days old. Valid annual pay was disclosed by 5 of 50 postings (10%); the median is 188,000 USD per year.
 
 ## Market Demand
 - **Relevant postings:** 50
@@ -9,25 +9,25 @@ The search found 50 relevant postings for Software engineer in Austin, Texas; 36
 
 ## Recent Hiring Activity
 - **Dated postings:** 50
-- **Posted in the last 30 days:** 36
+- **Posted in the last 30 days:** 35
 - **Newest posting age:** 2 days
 
 ## Salary Statistics
-- **Valid salary disclosures:** 4 of 50
-- **Disclosure rate:** 8%
-- **Median:** 194,000 USD per year
-- **Middle 50%:** 174,750 USD per year - 207,500 USD per year
+- **Valid salary disclosures:** 5 of 50
+- **Disclosure rate:** 10%
+- **Median:** 188,000 USD per year
+- **Middle 50%:** 135,000 USD per year - 200,000 USD per year
 - **Normalized period:** annual
 
 ## Skills Frequency
 | Skill | Posting count | Percentage |
 |---|---:|---:|
-| Java | 6 | 12.0% |
 | C++ | 5 | 10.0% |
 | Linux | 4 | 8.0% |
+| Java | 4 | 8.0% |
 | Python | 4 | 8.0% |
+| CI/CD | 2 | 4.0% |
 | Elasticsearch | 2 | 4.0% |
-| GCP | 2 | 4.0% |
 | TypeScript | 1 | 2.0% |
 | Rust | 1 | 2.0% |
 | Product Management | 1 | 2.0% |
@@ -35,16 +35,16 @@ The search found 50 relevant postings for Software engineer in Austin, Texas; 36
 
 ## Insights
 - **High** (50 supporting postings): 50 postings were analysed for demand; top hiring employers are Elastic, Oracle Corporation, Levi, Ray & Shoup. Confidence: High confidence is based on 50 total postings; high confidence requires at least 30.
-- **Low** (4 supporting postings): 4 of 50 postings (8%) disclosed valid annual pay; the middle 50% ranges from 174,750 USD per year to 207,500 USD per year. Confidence: Low confidence is based on 4 valid salary disclosures; medium confidence requires at least 10.
-- **High** (50 supporting postings): 36 of 50 dated postings were created in the last 30 days; the newest was 2 days ago. Confidence: High confidence is based on 50 dated postings; high confidence requires at least 30.
+- **Low** (5 supporting postings): 5 of 50 postings (10%) disclosed valid annual pay; the middle 50% ranges from 135,000 USD per year to 200,000 USD per year. Confidence: Low confidence is based on 5 valid salary disclosures; medium confidence requires at least 10.
+- **High** (50 supporting postings): 35 of 50 dated postings were created in the last 30 days; the newest was 2 days ago. Confidence: High confidence is based on 50 dated postings; high confidence requires at least 30.
 
 ## Recommendations
 - **Job title:** Software engineer
-- **Salary band:** 174,750 USD per year - 207,500 USD per year
-- **Top skills:** Java, C++, Linux, Python, Elasticsearch, GCP, TypeScript, Rust
+- **Salary band:** directional (5 postings): 135,000 USD per year - 200,000 USD per year
+- **Top skills:** C++, Linux, Java, Python, CI/CD, Elasticsearch, TypeScript, Rust
 
 ## Hiring Outlook
-**Hard to fill** - 50 postings, 36 in the last 30 days, 8% disclose pay, top 3 employers hold 38% of postings.
+**Hard to fill** - 50 postings, 35 in the last 30 days, 10% disclose pay, top 3 employers hold 40% of postings.
 
 ## Run Notes
 - **Questions:** Which specific type of engineer role do you mean?, Which city or area in Texas should I focus on, or should I search the whole region?

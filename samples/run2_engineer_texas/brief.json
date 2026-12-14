@@ -1,5 +1,5 @@
 {
-  "summary": "The search found 50 relevant postings for Software engineer in Austin, Texas; 36 of 50 dated postings were created in the last 30 days; the newest is 2 days old. Valid annual pay was disclosed by 4 of 50 postings (8%); the median is 194,000 USD per year.",
+  "summary": "The search found 50 relevant postings for Software engineer in Austin, Texas; 35 of 50 dated postings were created in the last 30 days; the newest is 2 days old. Valid annual pay was disclosed by 5 of 50 postings (10%); the median is 188,000 USD per year.",
   "insights": [
     {
       "finding": "50 postings were analysed for demand; top hiring employers are Elastic, Oracle Corporation, Levi, Ray & Shoup.",
@@ -10,15 +10,15 @@
       "supporting_posting_count": 50
     },
     {
-      "finding": "4 of 50 postings (8%) disclosed valid annual pay; the middle 50% ranges from 174,750 USD per year to 207,500 USD per year.",
+      "finding": "5 of 50 postings (10%) disclosed valid annual pay; the middle 50% ranges from 135,000 USD per year to 200,000 USD per year.",
       "confidence": "Low",
-      "posting_count": 4,
-      "confidence_reason": "Low confidence is based on 4 valid salary disclosures; medium confidence requires at least 10.",
+      "posting_count": 5,
+      "confidence_reason": "Low confidence is based on 5 valid salary disclosures; medium confidence requires at least 10.",
       "confidence_level": "Low",
-      "supporting_posting_count": 4
+      "supporting_posting_count": 5
     },
     {
-      "finding": "36 of 50 dated postings were created in the last 30 days; the newest was 2 days ago.",
+      "finding": "35 of 50 dated postings were created in the last 30 days; the newest was 2 days ago.",
       "confidence": "High",
       "posting_count": 50,
       "confidence_reason": "High confidence is based on 50 dated postings; high confidence requires at least 30.",
@@ -36,24 +36,19 @@
   },
   "recent_hiring_activity": {
     "dated_posting_count": 50,
-    "postings_last_30_days": 36,
+    "postings_last_30_days": 35,
     "most_recent_posting_days_ago": 2
   },
   "salary_statistics": {
     "salary_currency": "USD",
     "salary_period": "annual",
-    "median_annual": 194000.0,
-    "middle_50_low": 174750.0,
-    "middle_50_high": 207500.0,
-    "disclosed_salary_count": 4,
-    "disclosure_rate": 0.08
+    "median_annual": 188000.0,
+    "middle_50_low": 135000.0,
+    "middle_50_high": 200000.0,
+    "disclosed_salary_count": 5,
+    "disclosure_rate": 0.1
   },
   "skills_analysis": [
-    {
-      "skill_name": "Java",
-      "posting_count": 6,
-      "percentage": 12.0
-    },
     {
       "skill_name": "C++",
       "posting_count": 5,
@@ -65,17 +60,22 @@
       "percentage": 8.0
     },
     {
+      "skill_name": "Java",
+      "posting_count": 4,
+      "percentage": 8.0
+    },
+    {
       "skill_name": "Python",
       "posting_count": 4,
       "percentage": 8.0
     },
     {
-      "skill_name": "Elasticsearch",
+      "skill_name": "CI/CD",
       "posting_count": 2,
       "percentage": 4.0
     },
     {
-      "skill_name": "GCP",
+      "skill_name": "Elasticsearch",
       "posting_count": 2,
       "percentage": 4.0
     },
@@ -103,14 +103,14 @@
   "recommendations": [
     {
       "job_title": "Software engineer",
-      "salary_band": "174,750 USD per year - 207,500 USD per year",
+      "salary_band": "directional (5 postings): 135,000 USD per year - 200,000 USD per year",
       "top_skills": [
-        "Java",
         "C++",
         "Linux",
+        "Java",
         "Python",
+        "CI/CD",
         "Elasticsearch",
-        "GCP",
         "TypeScript",
         "Rust"
       ]
@@ -118,7 +118,7 @@
   ],
   "hiring_outlook": {
     "outlook": "Hard to fill",
-    "reason": "50 postings, 36 in the last 30 days, 8% disclose pay, top 3 employers hold 38% of postings."
+    "reason": "50 postings, 35 in the last 30 days, 10% disclose pay, top 3 employers hold 40% of postings."
   },
   "run_notes": {
     "questions": [
@@ -142,5 +142,5 @@
     ]
   },
   "generated_with": "live APIs",
-  "run_timestamp_utc": "2026-12-14T03:12:09.394710+00:00"
+  "run_timestamp_utc": "2026-12-14T16:04:55.807905+00:00"
 }

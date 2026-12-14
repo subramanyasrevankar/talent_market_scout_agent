@@ -157,3 +157,14 @@ converted with fixed reference rates.
 - The sample script waits 60 seconds between live runs and keeps output only when it has
   real Adzuna postings and a validated primary-model structured brief. A non-qualifying
   run removes only that sample's three generated output files and returns a failure code.
+
+## Assessment Evidence
+
+- **Architecture Diagram & Docs:** [docs/graph.mmd](docs/graph.mmd) and [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
+- **Technical Write-up:** [docs/WRITEUP.md](docs/WRITEUP.md)
+- **Human-in-the-Loop Demo:** [docs/HITL_DEMO.md](docs/HITL_DEMO.md)
+- **Sample Outputs:**
+  - Clear query (`Data Analyst`, `Bangalore`): [brief.json](samples/run1_data_analyst_bangalore/brief.json), [brief.md](samples/run1_data_analyst_bangalore/brief.md)
+  - Ambiguous query (`Engineer`, `Texas`): [brief.json](samples/run2_engineer_texas/brief.json), [brief.md](samples/run2_engineer_texas/brief.md), [questions.md](samples/run2_engineer_texas/questions.md)
+- **Streamlit UI:** Run `streamlit run app.py` (see `app.py` for interactive input, HITL pause/resume, and brief/evidence/postings/run-notes tabs).
+- **Test Suite:** `python -m pytest -q` (108 tests covering graph routing, HITL interrupts, salary/skill analysis, Store, `Send` fan-out, and thin-salary qualification).

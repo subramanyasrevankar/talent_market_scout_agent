@@ -1,7 +1,7 @@
 # Talent Market Brief
 
 ## Summary
-The search found 49 relevant postings for Data Analyst in Bangalore; 11 of 49 dated postings were created in the last 30 days; the newest is 0 days old. Valid annual pay was disclosed by 21 of 49 postings (43%); the median is 9.0 lakh INR per year.
+The search found 49 relevant postings for Data Analyst in Bangalore; 11 of 49 dated postings were created in the last 30 days; the newest is 1 days old. Valid annual pay was disclosed by 21 of 49 postings (43%); the median is 9.0 lakh INR per year.
 
 ## Market Demand
 - **Relevant postings:** 49
@@ -10,7 +10,7 @@ The search found 49 relevant postings for Data Analyst in Bangalore; 11 of 49 da
 ## Recent Hiring Activity
 - **Dated postings:** 49
 - **Posted in the last 30 days:** 11
-- **Newest posting age:** 0 days
+- **Newest posting age:** 1 day
 
 ## Salary Statistics
 - **Valid salary disclosures:** 21 of 49
@@ -36,7 +36,7 @@ The search found 49 relevant postings for Data Analyst in Bangalore; 11 of 49 da
 ## Insights
 - **High** (49 supporting postings): 49 postings were analysed for demand; top hiring employers are Multi Recruit, Wissen Technology, Amagi Media Labs. Confidence: High confidence is based on 49 total postings; high confidence requires at least 30.
 - **Medium** (21 supporting postings): 21 of 49 postings (43%) disclosed valid annual pay; the middle 50% ranges from 6.5 lakh INR per year to 13.0 lakh INR per year. Confidence: Medium confidence is based on 21 valid salary disclosures; medium confidence requires at least 10; high requires 30.
-- **High** (49 supporting postings): 11 of 49 dated postings were created in the last 30 days; the newest was 0 days ago. Confidence: High confidence is based on 49 dated postings; high confidence requires at least 30.
+- **High** (49 supporting postings): 11 of 49 dated postings were created in the last 30 days; the newest was 1 days ago. Confidence: High confidence is based on 49 dated postings; high confidence requires at least 30.
 
 ## Recommendations
 - **Job title:** Data Analyst
@@ -59,4 +59,3 @@ The search found 49 relevant postings for Data Analyst in Bangalore; 11 of 49 da
 - Postings without a source currency use the INR market currency; original currency and period fields remain unchanged in raw postings.
 - Pay counted when min and max are both present and above 0; a min of 0 is treated as missing; annual values outside 1,000-1,000,000 USD are excluded; predicted salaries are excluded.
 - Skills computed from 49 of 49 postings with usable text. Skill counts are based on the description text Adzuna returns, which may be shortened, so they can undercount.
-- Structured brief validation failed (attempt 1/2): BadRequestError.

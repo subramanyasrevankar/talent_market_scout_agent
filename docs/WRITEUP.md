@@ -37,14 +37,15 @@ looping indefinitely.  Clear requests skip the pause.
 
 ## Failure modes
 
-- **[PLACEHOLDER: my observed failure, evidence, cause.]**
-- **[PLACEHOLDER: my observed failure, evidence, cause.]**
-- **[PLACEHOLDER: my observed failure, evidence, cause.]**
+- **Zero-posting or location/country mismatch:** When a niche role or mismatched location/country (e.g., `"Quantum Firmware Engineer"` in `"Kumta"` with `--country in`) returns 0 postings after 2 broadened retries, the graph skips the LLM brief call entirely and returns a deterministic empty-result brief (`deterministic_empty_result`) with a run note to check spelling and `--country`, plus a placeholder outlook label.
+- **Thin salary disclosure and predicted salaries:** Adzuna returns `salary_is_predicted` as string `"1"`/`"0"`, and many postings omit pay or report `min = 0`. `analysis.py` parses string/boolean predicted flags, excludes predicted salaries and `min <= 0` records, and labels salary confidence `Low` when fewer than 10 valid disclosures exist.
+- **LLM rate limits (Groq 429) or schema errors (400):** `llm.py` enforces a trailing-60s token pacer (`TOKEN_BUDGET_TPM = 6500`), disables hidden retries (`max_retries=0`), caps retries, and falls back to a deterministic template brief (`write_brief_placeholder`) so the run completes without crashing.
 
 ## What's next
 
-- Add a persistent LangGraph checkpointer.
-- Add a persistent LangGraph Store for repeated currency/work-location preferences.
-- Add a small approval/edit step after search planning.
-- Add parallel batch skill extraction with LangGraph `Send`.
-- Use provider exchange rates where a production FX source is allowed.
+**Already implemented:** `approve_plan_pause` (plan approval/edit/stop gate), LangGraph `Send` fan-out (`analyse_batch` / `merge_batches` for > 200 postings), and `Store` (`src/talent_scout/store.py` for user preferences).
+
+**Remaining improvements:**
+- Swap `MemorySaver` for a persistent SQLite/Postgres LangGraph checkpointer so paused threads survive process restarts.
+- Use live FX rates where a production exchange-rate feed is allowed, instead of fixed reference rates.
+- Add end-to-end live-API integration tests for the `> 200 postings` `Send` fan-out path when higher API quotas are available.

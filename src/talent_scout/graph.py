@@ -890,8 +890,14 @@ def write_brief_placeholder(state: TalentScoutState) -> Dict[str, Any]:
         low = float(stats.get("middle_50_low", 0))
         high = float(stats.get("middle_50_high", 0))
         salary_band = (
-            f"{salary_format(low, str(stats['salary_currency']))} - "
-            f"{salary_format(high, str(stats['salary_currency']))}"
+            (
+                f"directional ({disclosed} {'posting' if disclosed == 1 else 'postings'}): "
+                f"{salary_format(low, str(stats['salary_currency']))} - "
+                f"{salary_format(high, str(stats['salary_currency']))}"
+                if 0 < disclosed < 10
+                else f"{salary_format(low, str(stats['salary_currency']))} - "
+                f"{salary_format(high, str(stats['salary_currency']))}"
+            )
             if low > 0 and high > 0
             else "Undisclosed - validate local market pay"
         )
