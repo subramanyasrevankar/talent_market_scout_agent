@@ -4,20 +4,34 @@ This project implements Joveo's Talent Market Scout Agent in Python.  It uses a 
 LangGraph `StateGraph`, a human-in-the-loop interrupt, Groq tool calling, deterministic
 market calculations, Pydantic-validated output, and the Adzuna jobs API.
 
+## Table of Contents
+- [Architecture](#architecture)
+- [Setup](#setup)
+- [Running](#running)
+- [Design Notes](#interview-design-notes)
+- [Architecture Docs](docs/ARCHITECTURE.md)
+
 ## Architecture
 
 ```mermaid
 flowchart TD
-    A[START] --> B[assess request]
-    B -->|clear| C[planning]
-    B -->|ambiguous| Q[clarification pause]
-    Q --> C
-    C --> D[fetch]
-    D -->|under threshold and retries left| E[broaden]
-    E --> D
-    D -->|enough or retries used| F[analyse]
-    F --> G[write brief]
-    G --> H[END]
+    START([__start__]) --> intake[intake]
+    intake --> clarify[clarify]
+    clarify -->|ambiguous| clarification[clarification pause]
+    clarify -->|clear| planning[planning]
+    clarification --> planning
+    planning -->|--approve-plan| approve_plan_pause[approve_plan_pause]
+    planning -->|default| fetch[fetch]
+    approve_plan_pause -->|stop| END([__end__])
+    approve_plan_pause -->|approve / edit| fetch
+    fetch -->|under threshold & retries < 2| broaden[broaden]
+    broaden --> fetch
+    fetch -->|<= 200 postings| analyse[analyse]
+    fetch -->|> 200 postings Send| analyse_batch[analyse_batch]
+    analyse_batch --> merge_batches[merge_batches]
+    analyse --> brief[brief]
+    merge_batches --> brief
+    brief --> END
 ```
 
 The first conditional edge skips clarification for clear requests and routes ambiguous
